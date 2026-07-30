@@ -1,0 +1,23 @@
+registry:
+  dice:
+    description: "Comprehensive dice rolling for tabletop games and randomization"
+    title: "Dice Roller"
+    type: server
+    dateAdded: "2026-07-30T00:00:00Z"
+    image: dice-mcp-server:latest
+    tools:
+      - name: flip_coin
+      - name: roll_dice
+      - name: roll_custom
+      - name: roll_stats
+      - name: roll_advantage
+      - name: roll_disadvantage
+      - name: roll_check
+      - name: roll_initiative
+    metadata:
+      category: productivity
+      tags:
+        - gaming
+        - dice
+      license: MIT
+      owner: local
